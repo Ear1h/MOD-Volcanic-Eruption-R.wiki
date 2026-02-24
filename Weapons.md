@@ -6,7 +6,6 @@ Compared to the original Minicharge+, the weapons have a more Gothic style and m
 
 ## Fist
  
-### Summary
 Standard melee weapon. The player starts with this weapon at the very beginning of the game. Unlike the original, its damage has been increased, and the attack range has been extended to hit larger enemies, such as Arachnotrons and Mancubi. The player can attack with both fists and kicks, and when using Berserk, the damage is multiplied by 5, allowing enemies like Pinkies to be killed with a single hit.
 
 | Category | Parameter | Value
@@ -50,7 +49,7 @@ Silent attack
 ***
 
 ## Chainsaw
-### Summary
+
 Enhanced version of the original chainsaw. It features two chainblades, allowing you to saw through enemies twice as fast. It also has an extended reach.
 
 | Category | Parameter | Value
@@ -67,7 +66,7 @@ Enhanced version of the original chainsaw. It features two chainblades, allowing
 ![CHAINSAW](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Chainsaw/Chainsaw.png)
 ---
 ## Pistol
-### Summary
+
 The most accurate automatic weapon in the player’s arsenal. Despite its low damage, its high rate of fire makes up for it.
 | Category | Parameter | Value
 |---------|-----------|-------|
@@ -85,8 +84,6 @@ The most accurate automatic weapon in the player’s arsenal. Despite its low da
 ![PISTOL](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Pistol/Pistol.png)
 
 ## Shotgun
----
-### Summary
 The Gothic Shotgun is your reliable companion at medium and close range. When crouching, it can also take down weaker enemies at longer distances thanks to reduced pellet spread.
 
 | Category | Parameter | Value
@@ -105,7 +102,6 @@ The Gothic Shotgun is your reliable companion at medium and close range. When cr
 ![SHOTGUN](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Shotgun/Shotgun.png)
 
 ## Super Shotgun
-### Summary
 The Super Shotgun deals massive damage to enemies at close range.
 
 | Category | Parameter | Value
@@ -124,7 +120,6 @@ The Super Shotgun deals massive damage to enemies at close range.
 ![SSG](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/SSG/SSG.png)
 ---
 ## Chaingun
-### Summary
 The chaingun is a modern iteration of heavy firearms, featuring increased rate of fire and higher
 
 | Category | Parameter | Value
@@ -143,7 +138,6 @@ The chaingun is a modern iteration of heavy firearms, featuring increased rate o
 ![CHAINGUN](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Chaingun/Chaingun.png)
 ---
 ## Rocket Launcher
-### Summary
 The Champion Rocket Launcher is an extremely fast-firing version of the old prototype. Its rockets travel 50% faster due to increased power.
 
 | Category | Parameter | Value
@@ -165,7 +159,6 @@ The Champion Rocket Launcher is an extremely fast-firing version of the old prot
 
 ---
 ## Plasma Rifle
-### Summary
 Standard Plasma Rifle.
 
 | Category | Parameter | Value
@@ -183,7 +176,6 @@ Standard Plasma Rifle.
 ![Plasma](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/PlasmaRifle/PlasmaRifle.png)
 ---
 ## BFG9000
-### Summary
 Standard BFG9000
 
 | Category | Parameter | Value
