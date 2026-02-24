@@ -2,6 +2,8 @@
 
 Compared to the original Minicharge+, the weapons have a more Gothic style and more pleasing sounds. When you select a weapon, a sound is played.
 
+***
+
 ## Fist
  
 ### Summary
@@ -26,7 +28,7 @@ Standard melee weapon. The player starts with this weapon at the very beginning 
 |  | Attacks per minute | 110.53 |
 |  | Range | 112.0 |
 
----
+***
 
 ### New Feature
 **Depending on RNG, you may attack either with kicks or punches**
@@ -45,7 +47,10 @@ Silent attack
 ![FOOT](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Fist/Foot.png)
 ![POWERFOOT](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Fist/PowerFoot.png)
 
-## CHAINSAW
+
+***
+
+## Chainsaw
 ### Summary
 Enhanced version of the original chainsaw. It features two chainblades, allowing you to saw through enemies twice as fast. It also has an extended reach.
 
@@ -62,16 +67,3 @@ Enhanced version of the original chainsaw. It features two chainblades, allowing
 ---
 ### SCREENSHOTS
 ![CHAINSAW](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Chainsaw/Chainsaw.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
