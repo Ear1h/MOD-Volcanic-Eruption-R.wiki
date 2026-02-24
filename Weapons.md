@@ -54,7 +54,7 @@ Enhanced version of the original chainsaw. It features two chainblades, allowing
 
 | Category | Parameter | Value
 |---------|-----------|-------|
-| **Weapon Attributes** | Name | Fist |  
+| **Weapon Attributes** | Name | Chainsaw|  
 |  | Weapon Slot | 1 | 
 |  | Ammo | Infinity |  
 | **Melee Attack** | Damage | 15 | 
@@ -124,7 +124,7 @@ The chaingun is a modern iteration of heavy firearms, featuring increased rate o
 
 | Category | Parameter | Value
 |---------|-----------|-------|
-| **Weapon Attributes** | Name | Pistol |  
+| **Weapon Attributes** | Name | Chaingun|  
 |  | Weapon Slot | 4 | 
 |  | Ammo | Clip |  
 |  | Ammo per Shot | 1 |  
