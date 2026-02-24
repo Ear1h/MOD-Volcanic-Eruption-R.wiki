@@ -38,7 +38,7 @@ Chance breakdown per attack type (based on weapon jump probabilities):
 Silent attack
 * This weapon does not trigger enemies when you attack.
 
-SCREENSHOTS
+### SCREENSHOTS
 ![FIST](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Fist/Fist.png)
 ![FOOT](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Fist/Foot.png)
 ![POWERFOOT](https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Fist/PowerFoot.png)
