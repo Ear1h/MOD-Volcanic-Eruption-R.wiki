@@ -7,6 +7,7 @@ Compared to the original Minicharge+, the weapons have a more Gothic style and m
 ### Summary
 Standard melee weapon. The player starts with this weapon at the very beginning of the game. Unlike the original, its damage has been increased, and the attack range has been extended to hit larger enemies, such as Arachnotrons and Mancubi. The player can attack with both fists and kicks, and when using Berserk, the damage is multiplied by 5, allowing enemies like Pinkies to be killed with a single hit.
 
+### Stats
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Fist |  
