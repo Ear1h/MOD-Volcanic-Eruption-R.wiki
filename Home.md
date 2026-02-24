@@ -1,0 +1,1 @@
+Welcome to the Volcanic Eruption Wiki. This is a fork of Minicharge+ by Tango, where the main goal is to add some QoL improvements and introduce new enemies with dismemberment patterns.
