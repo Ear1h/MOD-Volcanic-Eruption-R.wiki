@@ -9,7 +9,6 @@ Compared to the original Minicharge+, the weapons have a more Gothic style and m
 ### Summary
 Standard melee weapon. The player starts with this weapon at the very beginning of the game. Unlike the original, its damage has been increased, and the attack range has been extended to hit larger enemies, such as Arachnotrons and Mancubi. The player can attack with both fists and kicks, and when using Berserk, the damage is multiplied by 5, allowing enemies like Pinkies to be killed with a single hit.
 
-### Stats
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Fist |  
@@ -54,7 +53,6 @@ Silent attack
 ### Summary
 Enhanced version of the original chainsaw. It features two chainblades, allowing you to saw through enemies twice as fast. It also has an extended reach.
 
-### Stats
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Fist |  
@@ -71,7 +69,6 @@ Enhanced version of the original chainsaw. It features two chainblades, allowing
 ## Pistol
 ### Summary
 The most accurate automatic weapon in the player’s arsenal. Despite its low damage, its high rate of fire makes up for it.
-### Stats
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Pistol |  
@@ -91,7 +88,7 @@ The most accurate automatic weapon in the player’s arsenal. Despite its low da
 ---
 ### Summary
 The Gothic Shotgun is your reliable companion at medium and close range. When crouching, it can also take down weaker enemies at longer distances thanks to reduced pellet spread.
-### Stats
+
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Shotgun |  
@@ -129,7 +126,7 @@ The Super Shotgun deals massive damage to enemies at close range.
 ## Chaingun
 ### Summary
 The chaingun is a modern iteration of heavy firearms, featuring increased rate of fire and higher
-### Stats
+
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Pistol |  
@@ -148,7 +145,7 @@ The chaingun is a modern iteration of heavy firearms, featuring increased rate o
 ## Rocket Launcher
 ### Summary
 The Champion Rocket Launcher is an extremely fast-firing version of the old prototype. Its rockets travel 50% faster due to increased power.
-### Stats
+
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Rocket Launcher |  
@@ -170,7 +167,7 @@ The Champion Rocket Launcher is an extremely fast-firing version of the old prot
 ## Plasma Rifle
 ### Summary
 Standard Plasma Rifle.
-### Stats
+
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | Plasma rifle |  
@@ -188,7 +185,7 @@ Standard Plasma Rifle.
 ## BFG9000
 ### Summary
 Standard BFG9000
-### Stats
+
 | Category | Parameter | Value
 |---------|-----------|-------|
 | **Weapon Attributes** | Name | BFG9000 |  
