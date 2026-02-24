@@ -4,7 +4,7 @@ Compared to the original Minicharge+, the weapons have a more Gothic style and m
 
 ## Fist
  
-Summary
+### Summary
 Standard melee weapon. The player starts with this weapon at the very beginning of the game. Unlike the original, its damage has been increased, and the attack range has been extended to hit larger enemies, such as Arachnotrons and Mancubi. The player can attack with both fists and kicks, and when using Berserk, the damage is multiplied by 5, allowing enemies like Pinkies to be killed with a single hit.
 
 | Category | Parameter | Value
@@ -27,6 +27,7 @@ Standard melee weapon. The player starts with this weapon at the very beginning 
 
 ---
 
+### New Feature
 **Depending on RNG, you may attack either with kicks or punches**
 Notes: After testing on several mapsets (_Armadosia, Eternal Doom 3, BloodStrain, Thirty Years With Doom_), we found that this randomness does not significantly affect overall gameplay.
 
