@@ -1,13 +1,3 @@
-# Zombies
-
-## Zombie Fodder
-**Overall**
-
-
-**Stats**
-
-
-**Notes**
-
-
-**Screenshot**
+- **Monsters**
+  - [[Zombies]]
+    - [[Zombie Fodder]]
