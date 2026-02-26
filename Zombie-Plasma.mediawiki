@@ -1,0 +1,77 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie1.png|thumb|right|220px|Zombie Plasma.]]
+An alternative version of the [[Zombie Marine]], firing two weak plasma projectiles per shot from a prototype plasma rifle.
+
+== Tactical analysis ==
+Because its attack is projectile-based, it’s possible to dodge, making it an ideal choice if you want to create combat in open areas with minimal damage.
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Zombieman data (original)
+|-
+| Thing types|Thing type||10000 (decimal), 2710(hex)
+|-
+| Mobj|Enum||Deh_Actor_171 (172)
+|-
+| Hit points||40
+|-
+| Speed||8 map units per frame
+|-
+| Radius||20
+|-
+| Height||56
+|-
+| Mass||100
+|-
+| Reaction time||8 tics
+|-
+| Pain chance||200 (79.30%)
+|-
+| Pain time||6 tics
+|-
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||ZBAM
+|-
+| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+|-
+| A_Chase|Active sound||DSPOSACT
+|-
+| Pain sound||DSPOPAIN
+|-
+| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+|}
+
+{| {{prettytable}}
+!colspan=2|Ranged attack
+|-
+| Type|| Projectile
+|-
+| Enum||Deh_Actor_170 (171)
+|-
+| Velocity||22 map units per tic
+|-
+| Damage||1-4
+|-
+| Radius||4
+|-
+| Height||8
+|-
+| Sound||DSMPLZMS(firing)<br>DSFIRXPL (impact)
+|-
+| Flags|| 67088 (decimal)<br> 00010610 (hex)
+|-
+| Flags list|| 4: No blocklinks (Inert)<br> 9: No gravity<br>10: Drops off ledges<br>16: Projectile
+|}
+{{col-end}}
+
+== See also ==
+* [[Zombie Fodder]]
+* [[Zombie Marine ]]
