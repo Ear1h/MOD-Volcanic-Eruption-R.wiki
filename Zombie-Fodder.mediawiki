@@ -1,4 +1,4 @@
-[[File:Zombie2.png|thumb|right|220px|An Zombie Fodder.]]
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie9.png|thumb|right|220px|Zombie Fodder.]]
 The Zombie Fodder is a weakest enemy in the Volcanic Eruption resource pack. In nearly every aspect, it’s even weaker than the [[Zombie Marine]]. It appears throughout Hell as disposable cannon fodder.
 
 == Combat characteristics ==
