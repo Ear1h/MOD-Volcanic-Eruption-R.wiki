@@ -7,7 +7,7 @@ The Chaingunner deals significantly more damage per second with continuous fire 
 {{col-begin|width=auto}}
 {{col-break}}
 {| {{prettytable}}
-!colspan=2|Zombieman data (original)
+!colspan=2|Chaingunner data (original)
 |-
 | Thing types|Thing type||65 (decimal), 41 (hex)
 |-
