@@ -1,0 +1,86 @@
+== Combat characteristics ==
+
+== Tactical analysis ==
+
+== Notes ==
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Zombieman data (original)
+|-
+| Thing types|Thing type||3004 (decimal), BBC (hex)
+|-
+| Mobj|Enum||MT_POSSESSED (1)
+|-
+| Hit points||20
+|-
+| Speed||8 map units per frame
+|-
+| Radius||20
+|-
+| Height||56
+|-
+| Mass||100
+|-
+| Reaction time||8 tics
+|-
+| Pain chance||200 (79.30%)
+|-
+| Pain time||6 tics
+|-
+| Flags||{{c|4194310}} (decimal)<br>{{c|00400006}} (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||POSS
+|-
+| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+|-
+| A_Chase|Active sound||DSPOSACT
+|-
+| Pain sound||DSPOPAIN
+|-
+| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+|}
+{| {{prettytable}}
+! State!!Frames
+|-
+| Idling||2 [AB]
+|-
+| Chasing||8 [AABBCCDD]
+|-
+| Attacking||3 [EFE]
+|-
+| Pain state|Hurting||2 [GG]
+|-
+| Types of death|Dying||5 [HIJKL]
+|-
+| Gibs|Gibbing||9 [MNOPQRSTU]
+|-
+| Resurrecting||4 [KJIH]
+|}
+{{col-break|gap=1em}}
+{| {{prettytable}}
+!colspan=2|Ranged attack
+|-
+| Type||Hitscan
+|-
+| Damage||3-15 (Consoles: 3-24)
+|-
+| Sprite||PUFF (impact, miss)<br>BLUD (impact, hit)
+|-
+| Frames||4 [ABCD] (impact, miss)<br>3 [CBA] (impact, hit) <small>if damage > 13</small><br>2 [BA] (impact, hit) <small>if damage <= 12</small><br>1 [A] (impact, hit) <small>if damage <= 8</small>
+|-
+| Sound||DSPISTOL (firing)
+|}
+{{col-end}}
+
+== See also ==
+* [[Zombie Marine]]
+* [[Zombie Plasma ]]
