@@ -8,7 +8,7 @@ This zombie surpasses the [[Zombie Marine]] in every regard and is often encount
 {{col-begin|width=auto}}
 {{col-break}}
 {| {{prettytable}}
-!colspan=2|Zombieman data (original)
+!colspan=2|Zombie Shotgunner data (original)
 |-
 | Thing types|Thing type||9 (decimal), 9 (hex)
 |-
