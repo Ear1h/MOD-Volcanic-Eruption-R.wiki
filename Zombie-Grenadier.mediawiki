@@ -76,7 +76,7 @@ Upon death, he drops a rocket.
 |-
 | Flags|| 536937488 (decimal)<br> 20010410 (hex)
 |-
-| Flags list|| 4: No blocklinks (Inert)<br> 9: No gravity<br>10: Drops off ledges<br>16: Projectile<br> 29: Bounces
+| Flags list|| 4: No blocklinks (Inert)<br>10: Drops off ledges<br>16: Projectile<br> 29: Bounces
 |}
 {{col-end}}
 
