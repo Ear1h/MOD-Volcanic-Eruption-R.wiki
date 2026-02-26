@@ -82,5 +82,5 @@
 {{col-end}}
 
 == See also ==
-* [[Zombie Marine]]
+* [[Zombie Fodder]]
 * [[Zombie Plasma ]]
