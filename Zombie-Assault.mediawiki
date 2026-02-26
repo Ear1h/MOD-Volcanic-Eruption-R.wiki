@@ -8,7 +8,7 @@ This enemy sits midway between the [[Zombie Shotgunner]] and the [[Zombie Chaing
 {{col-begin|width=auto}}
 {{col-break}}
 {| {{prettytable}}
-!colspan=2|Zombieman data (original)
+!colspan=2|Zombie Assault data (original)
 |-
 | Thing types|Thing type||10006 (decimal), 2716 (hex)
 |-
