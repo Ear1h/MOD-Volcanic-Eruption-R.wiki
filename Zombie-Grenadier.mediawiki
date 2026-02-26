@@ -70,6 +70,8 @@ Upon death, he drops a rocket.
 |-
 | Radius||11
 |-
+| Splash Group|| 16
+|-
 | Height||8
 |-
 | Sound||DSGRENB(firing)<br>DSGRENXP (impact)
