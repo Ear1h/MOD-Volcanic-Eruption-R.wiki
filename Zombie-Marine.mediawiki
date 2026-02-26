@@ -1,8 +1,10 @@
 == Combat characteristics ==
+Despite having a firearm, this type of zombie is extremely inaccurate when shooting and may provoke another monster into infighting.
 
 == Tactical analysis ==
+Since this zombie uses hitscan attacks, it’s important to keep in mind that he becomes an extremely dangerous opponent in large numbers in open areas. Additionally, on '''-fast''', they can deal damage to the player quite frequently.
 
-== Notes ==
+If you need an equivalent zombie that attacks with projectiles instead, you will need [[Zombie Plasma]].
 
 == Data ==
 {{col-begin|width=auto}}
@@ -14,7 +16,7 @@
 |-
 | Mobj|Enum||MT_POSSESSED (1)
 |-
-| Hit points||20
+| Hit points||40
 |-
 | Speed||8 map units per frame
 |-
@@ -30,7 +32,7 @@
 |-
 | Pain time||6 tics
 |-
-| Flags||{{c|4194310}} (decimal)<br>{{c|00400006}} (hex)
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
 |-
 | Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
 |}
@@ -48,30 +50,13 @@
 |-
 | Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
 |}
-{| {{prettytable}}
-! State!!Frames
-|-
-| Idling||2 [AB]
-|-
-| Chasing||8 [AABBCCDD]
-|-
-| Attacking||3 [EFE]
-|-
-| Pain state|Hurting||2 [GG]
-|-
-| Types of death|Dying||5 [HIJKL]
-|-
-| Gibs|Gibbing||9 [MNOPQRSTU]
-|-
-| Resurrecting||4 [KJIH]
-|}
-{{col-break|gap=1em}}
+
 {| {{prettytable}}
 !colspan=2|Ranged attack
 |-
 | Type||Hitscan
 |-
-| Damage||3-15 (Consoles: 3-24)
+| Damage||9
 |-
 | Sprite||PUFF (impact, miss)<br>BLUD (impact, hit)
 |-
