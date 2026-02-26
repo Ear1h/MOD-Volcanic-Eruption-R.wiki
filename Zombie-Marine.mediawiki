@@ -1,3 +1,6 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie2.png|thumb|right|220px|Zombie Marine.]]
+A classic enemy of the Doom series. A former human consumed by Hell, he now attacks you with an assault rifle, firing once per attack.
+
 == Combat characteristics ==
 Despite having a firearm, this type of zombie is extremely inaccurate when shooting and may provoke another monster into infighting.
 
