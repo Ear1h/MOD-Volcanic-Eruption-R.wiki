@@ -1,0 +1,79 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie7.png|thumb|right|220px|Zombie Rocket.]]
+The Rocket Trooper is a soldier who attacks with a rocket launcher, comparable to the original Cyberdemon’s attack.
+
+== Tactical analysis ==
+Unlike the Cyberdemon, he has no inherent resistance to rockets and can be killed by his own projectile. However, with proper positioning, he can catch enemies off guard.
+
+He has a distinctive attack sound, alerting the player that he’s about to fire. Upon death, he drops a rocket.
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Zombie Rocket data (original)
+|-
+| Thing types|Thing type||10003 (decimal), 2713(hex)
+|-
+| Mobj|Enum||Deh_Actor_180 (181)
+|-
+| Hit points||45
+|-
+| Speed||8 map units per frame
+|-
+| Radius||20
+|-
+| Height||56
+|-
+| Mass||500
+|-
+| Reaction time||8 tics
+|-
+| Pain chance||192 (75%)
+|-
+| Pain time||6 tics
+|-
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||MPOS
+|-
+| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+|-
+| A_Chase|Active sound||DSPOSACT
+|-
+| Pain sound||DSPOPAIN
+|-
+| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+|}
+
+{| {{prettytable}}
+!colspan=2|Ranged attack
+|-
+| Type|| Projectile
+|-
+| Velocity||20 map units per tic
+|-
+| Damage||20-80 (Touch), <br>0-128 (Explosive), <br>20-208 (Total)
+|-
+| Radius||9
+|-
+| Height||8
+|-
+| Splash Group|| 16
+|-
+| Sound||DSRLAUNC (firing)<br>DSBAREXP(impact)
+|-
+| Flags|| 67088 (decimal)<br> 00010610 (hex)
+|-
+| Flags list|| 4: No blocklinks (Inert)<br> 9: No gravity<br>10: Drops off ledges<br>16: Projectile
+|}
+{{col-end}}
+
+== See also ==
+* [[Zombie Grenadier]]
+* [[Zombie Kamikaze]]
