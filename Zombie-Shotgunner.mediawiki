@@ -10,7 +10,7 @@ This zombie surpasses the [[Zombie Marine]] in every regard and is often encount
 {| {{prettytable}}
 !colspan=2|Zombieman data (original)
 |-
-| Thing types|Thing type||9(decimal), 9(hex)
+| Thing types|Thing type||9 (decimal), 9(hex)
 |-
 | Mobj|Enum||MT_SHOTGUY (2)
 |-
