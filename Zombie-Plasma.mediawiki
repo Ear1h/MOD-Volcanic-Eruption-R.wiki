@@ -8,7 +8,7 @@ Because its attack is projectile-based, it’s possible to dodge, making it an i
 {{col-begin|width=auto}}
 {{col-break}}
 {| {{prettytable}}
-!colspan=2|Zombieman data (original)
+!colspan=2|Zombie Plasma data (original)
 |-
 | Thing types|Thing type||10000 (decimal), 2710(hex)
 |-
