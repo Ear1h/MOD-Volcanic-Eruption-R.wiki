@@ -1,0 +1,68 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie10.png|thumb|right|220px|Zombie Assault.]]
+A former elite special forces soldier who assaults enemies on the front lines. His rifle is more accurate than the [[Zombie Marine]]’s assault rifle and deals more damage per shot. His speed allows him to quickly close the distance to his target.
+
+== Combat characteristics ==
+This enemy sits midway between the [[Zombie Shotgunner]] and the [[Zombie Chaingunner]] in terms of stats and overall threat level. The troopers themselves serve as an alternative to Wolfenstein SS (now replaced with the Nazi MP40). When the enemy has you in sight, he begins firing continuously. His rate of fire is slightly lower than that of the chaingunner.
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Zombieman data (original)
+|-
+| Thing types|Thing type||10006 (decimal), 2716 (hex)
+|-
+| Mobj|Enum||Deh_Actor_185 (186)
+|-
+| Hit points||50
+|-
+| Speed||10 map units per frame
+|-
+| Radius||20
+|-
+| Height||56
+|-
+| Mass||100
+|-
+| Reaction time||8 tics
+|-
+| Pain chance||192(75%)
+|-
+| Pain time||6 tics
+|-
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||ZSP2
+|-
+| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+|-
+| A_Chase|Active sound||DSPOSACT
+|-
+| Pain sound||DSPOPAIN
+|-
+| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+|}
+
+{| {{prettytable}}
+!colspan=2|Ranged attack
+|-
+| Type||Hitscan
+|-
+| Damage|| 10
+|-
+| Sprite||PUFF (impact, miss)<br>BLUD (impact, hit)
+|-
+| Frames||4 [ABCD] (impact, miss)<br>3 [CBA] (impact, hit) <small>if damage > 13</small><br>2 [BA] (impact, hit) <small>if damage <= 12</small><br>1 [A] (impact, hit) <small>if damage <= 8</small>
+|-
+| Sound||DSPISFIR(firing)
+|}
+{{col-end}}
+
+== See also ==
+* [[Zombie Shotgunner]]
