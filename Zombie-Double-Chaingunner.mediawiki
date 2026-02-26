@@ -1,0 +1,68 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie5.png|thumb|right|220px|Zombie Double Chaingunner.]]
+The Dual Chaingunner is the most powerful zombie-type enemy, wielding two chainguns. His fire rate is twice that of his regular single-gun counterpart. Thanks to the dual chainguns, he has a higher chance of dealing damage from long range. At close distance, he can kill the player almost instantly.
+
+== Combat characteristics ==
+The Double Chaingunner is an ideal turret-style enemy and is especially dangerous on ''-fast''. Unlike his counterpart, he plays a distinct “ready to fire” sound, giving the player a brief moment to react quickly.
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Double Chaingun data (original)
+|-
+| Thing types|Thing type||10001 (decimal), 2711 (hex)
+|-
+| Mobj|Enum||Deh_Actor_175 (176)
+|-
+| Hit points||100
+|-
+| Speed||8 map units per frame
+|-
+| Radius||20
+|-
+| Height||56
+|-
+| Mass||100
+|-
+| Reaction time||8 tics
+|-
+| Pain chance||170 (67.58%)
+|-
+| Pain time||6 tics
+|-
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||DPOS
+|-
+| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+|-
+| A_Chase|Active sound||DSPOSACT
+|-
+| Pain sound||DSPOPAIN
+|-
+| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+|}
+
+{| {{prettytable}}
+!colspan=2|Ranged attack
+|-
+| Type||Hitscan
+|-
+| Damage|| 9
+|-
+| Sprite||PUFF (impact, miss)<br>BLUD (impact, hit)
+|-
+| Frames||4 [ABCD] (impact, miss)<br>3 [CBA] (impact, hit) <small>if damage > 13</small><br>2 [BA] (impact, hit) <small>if damage <= 12</small><br>1 [A] (impact, hit) <small>if damage <= 8</small>
+|-
+| Sound||DSCGFIRE(firing)
+|}
+{{col-end}}
+
+== See also ==
+* [[Zombie Chaingunner]]
