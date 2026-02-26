@@ -1,0 +1,63 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie8.png|thumb|right|220px|Zombie Kamikaze.]]
+The Kamikaze is a dangerous enemy that constantly reveals its position to the player. Upon contact or death, it explodes.
+
+== Combat characteristics ==
+Extremely hazardous in tight spaces, it demands careful maneuvering from the player. It can also trigger a chain reaction, causing multiple Kamikazes to explode in an instant.
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Zombie Kamikaze data (original)
+|-
+| Thing types|Thing type||10004 (decimal), 2714 (hex)
+|-
+| Mobj|Enum||Deh_Actor_181 (182)
+|-
+| Hit points||60
+|-
+| Speed||10 map units per frame
+|-
+| Fast Speed||15 map units per frame
+|-
+| Radius||24
+|-
+| Height||56
+|-
+| Mass||150
+|-
+| Reaction time||8 tics
+|-
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||KAMI
+|-
+| Alert sound||DSPOSIT2
+|-
+| A_Chase|Active sound||DSAAAAAA
+|-
+| Types of death|Death sound||DSFDDIE (normal)<br>DSSLOP (gibs)
+|}
+{| {{prettytable}}
+!colspan=2|Melee attack
+|-
+| Damage||0-96
+|-
+| Sound||DSBAREXP (Hit)
+|-
+| Explosive Range||128.0
+|}
+{{col-end}}
+
+== Trivia ==
+* This monster was inspired by the original zombie from Quake and the Unwilling from the newer Doom.
+
+== See also ==
+* [[Zombie Grenadier]]
+* [[Zombie Rocket]]
