@@ -28,6 +28,10 @@
 ## Revenant
 - [[Draugr]]
 
+## Lost Souls
+- [[Lost Soul]]
+- [[Dron]]
+
 ## Mancubi
 - [[Mancubus]]
 - [[Flying Mancubus]]
