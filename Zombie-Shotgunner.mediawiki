@@ -1,0 +1,68 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie3.png|thumb|right|220px|Zombie Shotgunner.]]
+The classic shotgun guy is dangerous at any range due to the number of pellets fired from his shotgun.
+
+== Combat characteristics ==
+This zombie surpasses the [[Zombie Marine]] in every regard and is often encountered as the main fighting force among the zombified soldiers on Phobos.
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Zombieman data (original)
+|-
+| Thing types|Thing type||9(decimal), 9(hex)
+|-
+| Mobj|Enum||MT_SHOTGUY (2)
+|-
+| Hit points||30
+|-
+| Speed||8 map units per frame
+|-
+| Radius||20
+|-
+| Height||56
+|-
+| Mass||100
+|-
+| Reaction time||8 tics
+|-
+| Pain chance||170 (67.58%)
+|-
+| Pain time||6 tics
+|-
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||POSS
+|-
+| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+|-
+| A_Chase|Active sound||DSPOSACT
+|-
+| Pain sound||DSPOPAIN
+|-
+| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+|}
+
+{| {{prettytable}}
+!colspan=2|Ranged attack
+|-
+| Type||Hitscan
+|-
+| Damage|| 9-27
+|-
+| Sprite||PUFF (impact, miss)<br>BLUD (impact, hit)
+|-
+| Frames||4 [ABCD] (impact, miss)<br>3 [CBA] (impact, hit) <small>if damage > 13</small><br>2 [BA] (impact, hit) <small>if damage <= 12</small><br>1 [A] (impact, hit) <small>if damage <= 8</small>
+|-
+| Sound||DSSHOTGN(firing)
+|}
+{{col-end}}
+
+== See also ==
+* [[Zombie Assault]]
