@@ -11,7 +11,7 @@ Due to his extremely low health, he can be useful for various arenas where you n
 {{col-begin|width=auto}}
 {{col-break}}
 {| {{prettytable}}
-!colspan=2|Zombieman data (original)
+!colspan=2|Zombie Fodder data (original)
 |-
 | Thing types|Thing type||10005 (decimal), 2715 (hex)
 |-
