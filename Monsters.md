@@ -1,5 +1,3 @@
-# MONSTERS
-
 ## Zombies
 - [[Zombie Fodder]]
 - [[Zombie Marine]]
@@ -63,7 +61,7 @@
 - [[Diabolist]]
 - [[Resurrector]]
 
-## Hazard
+## Hazards
 - [[Diabolist Curse Statue]]
 - [[Minen]]
 - [[Tesla]]
