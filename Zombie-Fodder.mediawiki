@@ -1,8 +1,11 @@
+[[File:Zombie2.png|thumb|right|220px|An Zombie Fodder.]]
+The Zombie Fodder is a weakest enemy in the Volcanic Eruption resource pack. In nearly every aspect, it’s even weaker than the [[Zombie Marine]]. It appears throughout Hell as disposable cannon fodder.
+
 == Combat characteristics ==
+His only weapon is his claws, which deal only a quarter of the damage to a healthy player (no armor and 100% health). He can be killed with any weapon, even a pistol or bare fists without Berserk - so there's no need to waste precious ammo.
 
 == Tactical analysis ==
-
-== Notes ==
+Due to his extremely low health, he can be useful for various arenas where you need a lot of gore and dismemberment on screen.
 
 == Data ==
 {{col-begin|width=auto}}
@@ -10,11 +13,11 @@
 {| {{prettytable}}
 !colspan=2|Zombieman data (original)
 |-
-| Thing types|Thing type||3004 (decimal), BBC (hex)
+| Thing types|Thing type||10005 (decimal), 2715 (hex)
 |-
-| Mobj|Enum||MT_POSSESSED (1)
+| Mobj|Enum||Deh_Actor_183 (184)
 |-
-| Hit points||20
+| Hit points||15
 |-
 | Speed||8 map units per frame
 |-
@@ -26,11 +29,11 @@
 |-
 | Reaction time||8 tics
 |-
-| Pain chance||200 (79.30%)
+| Pain chance||192 (75%)
 |-
-| Pain time||6 tics
+| Pain time||8 tics
 |-
-| Flags||{{c|4194310}} (decimal)<br>{{c|00400006}} (hex)
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
 |-
 | Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
 |}
@@ -38,48 +41,29 @@
 {| {{prettytable}}
 !colspan=2|Sprites & sounds
 |-
-| Sprite name||POSS
+| Sprite name||ZOMB
 |-
-| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+| Alert sound||DSFDSEE
 |-
-| A_Chase|Active sound||DSPOSACT
+| A_Chase|Active sound||DSFDACT
 |-
-| Pain sound||DSPOPAIN
+| Pain sound||DSFDPN
 |-
-| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+| Types of death|Death sound||DSFDDIE (normal)<br>DSSLOP (gibs)
 |}
 {| {{prettytable}}
-! State!!Frames
+!colspan=2|Melee attack
 |-
-| Idling||2 [AB]
+| Damage||25
 |-
-| Chasing||8 [AABBCCDD]
+| Sound||DSCLAW (Hit)
 |-
-| Attacking||3 [EFE]
-|-
-| Pain state|Hurting||2 [GG]
-|-
-| Types of death|Dying||5 [HIJKL]
-|-
-| Gibs|Gibbing||9 [MNOPQRSTU]
-|-
-| Resurrecting||4 [KJIH]
-|}
-{{col-break|gap=1em}}
-{| {{prettytable}}
-!colspan=2|Ranged attack
-|-
-| Type||Hitscan
-|-
-| Damage||3-15 (Consoles: 3-24)
-|-
-| Sprite||PUFF (impact, miss)<br>BLUD (impact, hit)
-|-
-| Frames||4 [ABCD] (impact, miss)<br>3 [CBA] (impact, hit) <small>if damage > 13</small><br>2 [BA] (impact, hit) <small>if damage <= 12</small><br>1 [A] (impact, hit) <small>if damage <= 8</small>
-|-
-| Sound||DSPISTOL (firing)
+| Melee Range||80.0
 |}
 {{col-end}}
+
+== Trivia ==
+* This monster was inspired by the original zombie from Quake and the Unwilling from the newer Doom.
 
 == See also ==
 * [[Zombie Marine]]
