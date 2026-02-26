@@ -1,0 +1,85 @@
+[[https://github.com/Ear1h/MOD-Volcanic-Eruption-R/blob/main/Images/Monsters/Zombies/Zombie6.png|thumb|right|220px|Zombie Grenadier.]]
+The Grenadier is a heavy soldier armed with a grenade launcher. He is the toughest zombie soldier in the current roster.
+
+== Tactical analysis ==
+The Grenadier fires grenades at different angles depending on the distance to his target. At close range, he shoots slightly above the player so the grenade can still hit. At longer range, the grenade travels in a higher arc, allowing it to clear certain obstacles. Before firing, he plays a “ready to fire” sound.
+
+The grenade only bounces off the floor; it explodes upon contact with a wall or any enemy. He is especially effective when placed on elevated positions.
+
+Upon death, he drops a rocket.
+
+== Notes ==
+
+* The Grenadier is a somewhat unstable enemy, as proper grenade bounce mechanics were not fully implemented even in MBF21.
+
+== Data ==
+{{col-begin|width=auto}}
+{{col-break}}
+{| {{prettytable}}
+!colspan=2|Zombie Grenadier data (original)
+|-
+| Thing types|Thing type||10000 (decimal), 2712 (hex)
+|-
+| Mobj|Enum||Deh_Actor_178 (179)
+|-
+| Hit points||180
+|-
+| Speed||7 map units per frame
+|-
+| Radius||20
+|-
+| Height||56
+|-
+| Mass||500
+|-
+| Reaction time||8 tics
+|-
+| Pain chance||200 (79.30%)
+|-
+| Pain time||6 tics
+|-
+| Flags|| 4194310 (decimal)<br> 00400006 (hex)
+|-
+| Flags list|| 1: Obstacle<br> 2: Shootable<br>22: Affects kill %
+|}
+{{col-break|gap=0.5em}}
+{| {{prettytable}}
+!colspan=2|Sprites & sounds
+|-
+| Sprite name||GRDR
+|-
+| Alert sound||DSPOSIT1,<br>DSPOSIT2, or<br>DSPOSIT3
+|-
+| A_Chase|Active sound||DSPOSACT
+|-
+| Pain sound||DSPOPAIN
+|-
+| Types of death|Death sound||DSPODTH1,<br>DSPODTH2, or<br>DSPODTH3 (normal)<br>DSSLOP (gibs)
+|}
+
+{| {{prettytable}}
+!colspan=2|Ranged attack
+|-
+| Type|| Projectile
+|-
+| Mobj|Enum||Deh_Actor_176 (177)
+|-
+| Velocity||15 map units per tic
+|-
+| Damage||10-40 (Touch), <br>0-60 (Explosive), <br>10-100 (Total)
+|-
+| Radius||11
+|-
+| Height||8
+|-
+| Sound||DSGRENB(firing)<br>DSGRENXP (impact)
+|-
+| Flags|| 536937488 (decimal)<br> 20010410 (hex)
+|-
+| Flags list|| 4: No blocklinks (Inert)<br> 9: No gravity<br>10: Drops off ledges<br>16: Projectile<br> 29: Bounces
+|}
+{{col-end}}
+
+== See also ==
+* [[Zombie Rocket]]
+* [[Zombie Kamikaze]]
