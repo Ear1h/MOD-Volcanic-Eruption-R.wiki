@@ -18,7 +18,7 @@ Upon death, he drops a rocket.
 {| {{prettytable}}
 !colspan=2|Zombie Grenadier data (original)
 |-
-| Thing types|Thing type||10000 (decimal), 2712 (hex)
+| Thing types|Thing type||10002 (decimal), 2712 (hex)
 |-
 | Mobj|Enum||Deh_Actor_178 (179)
 |-
